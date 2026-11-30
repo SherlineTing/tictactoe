@@ -10,10 +10,10 @@
 2. [Fitur Utama](#-fitur-utama)
 3. [Struktur Kode & Arsitektur](#-struktur-kode--arsitektur)
 4. [Prasyarat & Instalasi](#-prasyarat--instalasi)
-5. [Cara Kompilasi](#cara-kompilasi)
-6. [Kontrol Permainan](#kontrol-permainan)
-7. [File Eksternal](#file-eksternal)
-8. [Credits](#credits)
+5. [Cara Kompilasi](#-cara-kompilasi)
+6. [Kontrol Permainan](#-kontrol-permainan)
+7. [File Eksternal](#-file-eksternal)
+8. [Credits](#-credits)
 
 ### **📖 Latar Belakang & Studi Kasus**
 
