@@ -137,5 +137,5 @@ File akan dibuat atau diperbarui secara otomatis ketika program menyimpan skor.
 |---|---|
 | Bebby Diwa Anzani | 2617051030 |
 | Sherline Ting | 2617051046 |
-
+| Rizki Bintang Armando | 2617051020 |
 Dibuat dengan C++ menggunakan library Ncurses.
