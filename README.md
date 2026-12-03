@@ -46,7 +46,7 @@ Proyek ini menggunakan satu file utama untuk menyimpan seluruh kode program.
 
 **Struktur proyek:**
 
-`📦 Tic-Tac-Toe`
+`📦 Pinky-Bunny-Tic-Tac-Toe`
 
 `┣ 📜 main.cpp`
 
