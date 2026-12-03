@@ -9,7 +9,6 @@ char papan[3][3];
 int posisiBaris = 0;
 int posisiKolom = 0;
 char pemain = 'X';
-
 int skorX = 0;
 int skorO = 0;
 int seri = 0;
