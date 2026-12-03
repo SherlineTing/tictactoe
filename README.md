@@ -78,6 +78,12 @@ Proyek ini menggunakan satu file utama untuk menyimpan seluruh kode program.
 
 10. **Fungsi main()** : Menjadi fungsi utama yang menginisialisasi Ncurses, mengatur warna, membaca skor, menampilkan menu, dan menjalankan permainan.
 
+11. **Fungsi aturWarna()** : Mengatur kombinasi warna yang digunakan dalam permainan menggunakan fungsi "start_color()" dan "init_pair()". Warna yang diterapkan meliputi kuning, cyan, putih, hijau, merah, dan beberapa variasi warna pink.
+
+12. **Fungsi gambarKelinci()** : Menampilkan dekorasi gambar kelinci menggunakan karakter ASCII. Fungsi ini juga menerapkan warna pink agar sesuai dengan tema permainan.
+
+13. **Fungsi tampilkanMenu()** : Menampilkan halaman menu utama dengan tema Pinky Pinky Bunny. Bagian ini memuat judul permainan, gambar kelinci, pilihan menu, dan dekorasi berwarna pink.
+
 ### **⚙ Prasyarat & Instalasi**
 
 **Pastikan perangkat memiliki:**
