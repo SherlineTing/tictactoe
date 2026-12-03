@@ -3,7 +3,6 @@
 ***Tugas Akhir / Final Project Pemrograman C++***
 
 ***Game Tic Tac Toe berbasis konsol menggunakan bahasa C++ dan library Ncurses. Permainan ini mendukung dua pemain lokal dengan kontrol keyboard, tampilan papan interaktif, serta sistem penyimpanan skor.***
-
 ### **📋 Daftar Isi**
 
 1. [Latar Belakang & Studi Kasus](#-latar-belakang--studi-kasus)
