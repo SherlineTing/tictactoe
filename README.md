@@ -17,7 +17,9 @@
 
 ### **📖 Latar Belakang & Studi Kasus**
 
-Proyek ini dikembangkan sebagai tugas akhir mata kuliah Pemrograman C++. Tujuannya untuk menerapkan konsep dasar pemrograman C++ melalui pembuatan permainan Tic Tac Toe.
+Proyek ini dikembangkan sebagai tugas akhir mata kuliah Pemrograman C++. Tujuannya untuk menerapkan konsep dasar pemrograman C++ melalui pembuatan permainan Tic Tac Toe dengan tampilan terminl yang interaktif.
+
+Permainan ini mengusung tema Pinky Pinky Bunny dengan dominasi warna pink dan dekorasi gambar kelinci berbasis karakter ASCII. Selain memberikan tampilan yang menarik, proyek ini juga menerapkan beberapa konsep pemrograman.
 
 **Konsep pemrograman yang diterapkan meliputi:**
 
