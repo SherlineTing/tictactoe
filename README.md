@@ -23,13 +23,12 @@ Permainan ini mengusung tema Pinky Pinky Bunny dengan dominasi warna pink dan de
 
 **Konsep pemrograman yang diterapkan meliputi:**
 
-- **Array:** Menyimpan kondisi papan permainan berukuran 3 × 3.
-- **Function:** Membagi program menjadi beberapa fungsi agar kode lebih terstruktur.
-- **Conditional Statement:** Mengatur pergantian pemain, pemeriksaan kemenangan, dan kondisi seri.
-- **Looping:** Mengatur perulangan permainan dan proses input keyboard.
-- **File Handling (I/O):** Membaca dan menyimpan skor pemain melalui file "skor.txt".
-- **External Library:** Menggunakan Ncurses untuk membuat tampilan permainan berbasis terminal dan menerima input keyboard.
-
+- **Array:** Menyimpan kondisi papan permainan menggunakan array dua dimensi berukuran 3 × 3.
+- **Function:** Membagi program menjadi beberapa fungsi agar kode lebih terstruktur dan mudah dipahami.
+- **Fonditional Statement:** Mengatur pergantian pemain, pemeriksaan kemenangan, dan kondisi seri.
+- **Looping:** Mengatur perulangan permainan, tampilan papan, dan input keyboard.
+- **File Handling (I/O):** Membaca dan menyimpan data skor pemain melalui file "skor.txt".
+- **External Library:** Menggunakan Ncurses untuk mengatur tampilan terminal, warna, posisi teks, dan input keyboard.
 ### **✨ Fitur Utama**
 
 - **Local Multiplayer:** Mendukung dua pemain dalam satu perangkat.
