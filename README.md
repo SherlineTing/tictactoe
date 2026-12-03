@@ -122,7 +122,7 @@ Buka terminal pada direktori proyek, kemudian jalankan perintah:
 
 **File** ```"skor.txt"```
 
-Digunakan untuk menyimpan data skor permainan.
+Digunakan untuk menyimpan data skor permainan, yaitu jumlah kemenangan pemain X, kemenangan pemain O, dan jumlah permainan seri.
 
 File akan dibuat atau diperbarui secara otomatis ketika program menyimpan skor.
 
