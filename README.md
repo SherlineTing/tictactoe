@@ -117,7 +117,7 @@ Buka terminal pada direktori proyek, kemudian jalankan perintah:
 | Memilih kotak | Enter |
 | Mengulang permainan | R |
 | Keluar dari permainan | ESC |
-
+| Keluar dari program | pilih menu 3 |
 ### **📂 File Eksternal**
 
 **File** ```"skor.txt"```
