@@ -32,14 +32,18 @@ Permainan ini mengusung tema Pinky Pinky Bunny dengan dominasi warna pink dan de
 ### **✨ Fitur Utama**
 
 - **Local Multiplayer:** Mendukung dua pemain dalam satu perangkat.
+- **Pink Bunny Theme:** Menggunakan tema warna pink dengan dekorasi kelinci ASCII.
+- **Colorful Main Menu:** Menampilkan menu utama dengan kombinasi warna dan pilihan permainan.
 - **Interactive Game Board:** Menampilkan papan permainan berukuran 3 × 3.
+- **Colorful Player Marker:** Simbol X ditampilkan dengan warna kuning, sedangkan simbol O menggunakan warna pink.
+- **Cursor Highlight:** Memberikan sorotan pada kotak yang sedang dipilih.
 - **Keyboard Navigation:** Menggerakkan kursor menggunakan tombol panah.
-- **Player Marker:** Pemain X ditampilkan dengan warna merah dan pemain O dengan warna biru.
 - **Win Detection:** Memeriksa kemenangan berdasarkan kombinasi baris, kolom, dan diagonal.
 - **Draw Detection:** Mendeteksi kondisi seri ketika seluruh kotak terisi tanpa pemenang.
 - **Score System:** Menghitung jumlah kemenangan pemain X, pemain O, dan hasil seri.
-- **Persistent Score:** Menyimpan data skor ke dalam file "skor.txt" agar tetap tersedia ketika program dijalankan kembali.
+- **Persistent Score:** Menyimpan data skor ke dalam file skor.txt agar tetap tersedia ketika program dijalankan kembali.
 - **Restart Game:** Memulai ulang permainan menggunakan tombol R.
+Main Menu Navigation: Kembali ke menu utama menggunakan tombol ESC.
 
 ### **🏗 Struktur Kode & Arsitektur**
 
